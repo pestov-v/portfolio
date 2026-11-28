@@ -132,7 +132,7 @@ export const About = () => {
           <div className={style.infoCards}>
             <div className={style.infoCard}>
               <span className={`${style.infoKey} scrambled`}>{t.ui.locationLabel}</span>
-              <span className={style.infoValue}>Poland, Wroclaw</span>
+              <span className={style.infoValue}>Poland, Lodz</span>
             </div>
             {/* <div className={style.infoCard}>
               {badgeReady && (

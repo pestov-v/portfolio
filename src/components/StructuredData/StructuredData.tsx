@@ -28,7 +28,7 @@ const personSchema = {
   telephone: "+380970097343",
   address: {
     "@type": "PostalAddress",
-    addressLocality: "Wroclaw",
+    addressLocality: "Lodz",
     addressCountry: "PL",
   },
   alumniOf: {
