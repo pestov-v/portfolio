@@ -83,11 +83,11 @@ export const Header: NextPage = () => {
 
   useEffect(() => {
     const skillsEn =
-      "Full-Stack Developer, Frontend Architect, Software Engineer";
+      "Full-Stack Developer, Frontend Architect, Back-end Developer, Software Engineer";
     const skillsUk =
-      "Full-Stack Розробник, Frontend Архітектор, Software Engineer";
+      "Full-Stack Розробник, Frontend Архітектор, Back-end Розробник, Software Engineer";
     const skillsBg =
-      "Full-Stack Разработчик, Frontend Архитект, Software Engineer";
+      "Full-Stack Разработчик, Frontend Архитект, Back-end Разработчик, Software Engineer";
     let skills = skillsEn;
     if (language === "uk") skills = skillsUk;
     else if (language === "bg") skills = skillsBg;
