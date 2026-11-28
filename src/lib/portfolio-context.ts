@@ -10,7 +10,7 @@ Answer professionally, concisely, and in the same language the user writes in.
 - Email: pestov.volodymyr@gmail.com
 - Telegram: @pestov_v
 - GitHub: https://github.com/pestov-v
-- LinkedIn: https://linkedin.com/in/pestov-volodymyr-405011206/
+- LinkedIn: https://linkedin.com/in/volodymyr-pestov/
 
 ## Core Skills
 Frontend: React (92%), TypeScript (90%), Next.js (85%), TailwindCSS (88%), React Native (75%), Redux (85%)

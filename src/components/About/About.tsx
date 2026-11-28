@@ -13,29 +13,29 @@ gsap.registerPlugin(ScrambleTextPlugin, ScrollTrigger);
 
 export const About = () => {
   const { t } = useLanguage();
-  const { resolvedTheme } = useTheme();
+  // const { resolvedTheme } = useTheme();
   const sectionRef = useRef<HTMLElement>(null);
   // LinkedIn badge is rendered client-only: its script mutates the DOM
   // (data-rendered/data-uid), which breaks SSR hydration if pre-rendered
-  const [badgeReady, setBadgeReady] = useState(false);
+  // const [badgeReady, setBadgeReady] = useState(false);
 
-  useEffect(() => {
-    setBadgeReady(true);
-  }, []);
+  // useEffect(() => {
+  //   setBadgeReady(true);
+  // }, []);
 
-  useEffect(() => {
-    if (!badgeReady) return;
-    const src = "https://platform.linkedin.com/badges/js/profile.js";
-    if (document.querySelector(`script[src="${src}"]`)) {
-      (window as any).LIRenderAll?.();
-      return;
-    }
-    const script = document.createElement("script");
-    script.src = src;
-    script.async = true;
-    script.defer = true;
-    document.body.appendChild(script);
-  }, [badgeReady]);
+  // useEffect(() => {
+  //   // if (!badgeReady) return;
+  //   const src = "https://platform.linkedin.com/badges/js/profile.js";
+  //   // if (document.querySelector(`script[src="${src}"]`)) {
+  //   //   (window as any).LIRenderAll?.();
+  //   //   return;
+  //   // }
+  //   const script = document.createElement("script");
+  //   script.src = src;
+  //   script.async = true;
+  //   script.defer = true;
+  //   document.body.appendChild(script);
+  // }, []);
 
   useEffect(() => {
     const section = sectionRef.current;
@@ -134,7 +134,7 @@ export const About = () => {
               <span className={`${style.infoKey} scrambled`}>{t.ui.locationLabel}</span>
               <span className={style.infoValue}>Poland, Wroclaw</span>
             </div>
-            <div className={style.infoCard}>
+            {/* <div className={style.infoCard}>
               {badgeReady && (
                 <div
                   className="badge-base LI-profile-badge"
@@ -153,7 +153,7 @@ export const About = () => {
                   </a>
                 </div>
               )}
-            </div>
+            </div> */}
             <div className={style.infoCard}>
               <span className={`${style.infoKey} scrambled`}>{t.ui.statusLabel}</span>
               <span className={`${style.infoValue} ${style.infoValueAccent}`}>
