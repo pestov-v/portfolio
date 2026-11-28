@@ -396,6 +396,68 @@ export const _projects: TProjects = [
     },
   },
   {
+    id: 24,
+    translationKey: "forexbroker",
+    title: "i88.io — Forex Broker & Market Analytics Platform",
+    description:
+      "All-in-one market analytics and trading intelligence platform providing real-time multi-asset data feeds, interactive charting, forex heatmaps, screeners, and customizable trader workspaces.",
+    href: "https://i88.io",
+    image: "forex-broker",
+    alt: "i88.io Forex Broker and Market Analytics Platform",
+    additionalInfo:
+      "Real-time market analytics · Multi-asset workspace (Forex, Crypto, Stocks) · Interactive TradingView charts · Economic calendar & screeners · Next.js, TypeScript, WebSockets, TailwindCSS",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "TailwindCSS",
+      "WebSockets",
+      "TradingView API",
+      "Node.js",
+    ],
+    caseStudy: {
+      challenge:
+        "Traders and investors juggle fragmented tools across multiple tabs to track forex pairs, crypto, and macro indicators. Existing financial portals suffer from high latency, cluttered non-customizable interfaces, slow mobile responsiveness, and delayed reaction to macroeconomic news and high-volatility market events.",
+      solution:
+        "Engineered an institutional-grade, all-in-one market analytics platform with low-latency WebSocket streaming for real-time price updates. Implemented customizable modular workspaces with draggable widgets, interactive TradingView charts, multi-currency forex performance heatmaps, advanced market screeners, and an integrated economic calendar with instant event impact tracking.",
+      result:
+        "Sub-100ms real-time quote updates via WebSockets with smooth 60fps chart rendering during high volatility. Unified multi-asset market surveillance into a single synchronized workspace, drastically reducing context-switching and latency for active forex and multi-asset traders.",
+      technologies: [
+        "Next.js",
+        "TypeScript",
+        "TailwindCSS",
+        "WebSockets",
+        "TradingView API",
+        "Node.js",
+      ],
+      diagrams: [
+        {
+          chart: `graph TD
+    A[Market Data Providers & Liquidity Feeds] -->|Raw Quote Stream| B(Streaming Gateway)
+
+    subgraph "Real-Time Ingestion"
+    B --> C[WebSocket Cluster & Redis Pub-Sub]
+    C -->|Throttled Stream| D[Client WebSocket Hub]
+    end
+
+    subgraph "State & Analytics Engine"
+    D --> E[Order Book & Price Cache]
+    D --> F[Technical Indicators Engine]
+    D --> G[Forex Correlation & Heatmap]
+    end
+
+    subgraph "Modular UI Layer"
+    E --> H[Interactive TradingView Chart]
+    F --> I[Market Screeners & Heatmaps]
+    G --> J[Macro Economic Calendar]
+    E & F --> K[Customizable Trader Workspace]
+    end`,
+          caption:
+            "Real-time financial analytics architecture: raw multi-asset market data feeds are ingested via a high-throughput WebSocket gateway and Redis pub/sub, processed by client-side caching and technical analysis engines, and rendered in a modular, low-latency trading dashboard.",
+        },
+      ],
+    },
+  },
+  {
     id: 21,
     translationKey: "jsontojsx",
     title: "JSONtoJSX — AI-Powered Schema Engine & Playground",

@@ -172,6 +172,11 @@ export interface Translation {
       solution: string;
       result: string;
     };
+    forexbroker: {
+      challenge: string;
+      solution: string;
+      result: string;
+    };
     aurabeauty: {
       challenge: string;
       solution: string;
@@ -252,6 +257,11 @@ export interface Translation {
       additionalInfo: string;
     };
     jsontojsx: {
+      title: string;
+      description: string;
+      additionalInfo: string;
+    };
+    forexbroker: {
       title: string;
       description: string;
       additionalInfo: string;
@@ -513,6 +523,14 @@ export const translations: Record<
         result:
           "Complete elimination of developer dependency when creating forms. Time-to-Market reduced from several weeks to several hours.",
       },
+      forexbroker: {
+        challenge:
+          "Traders and investors juggle fragmented tools across multiple tabs to track forex pairs, crypto, and macro indicators. Existing financial portals suffer from high latency, cluttered non-customizable interfaces, slow mobile responsiveness, and delayed reaction to macroeconomic news and high-volatility market events.",
+        solution:
+          "Engineered an institutional-grade, all-in-one market analytics platform with low-latency WebSocket streaming for real-time price updates. Implemented customizable modular workspaces with draggable widgets, interactive TradingView charts, multi-currency forex performance heatmaps, advanced market screeners, and an integrated economic calendar with instant event impact tracking.",
+        result:
+          "Sub-100ms real-time quote updates via WebSockets with smooth 60fps chart rendering during high volatility. Unified multi-asset market surveillance into a single synchronized workspace, drastically reducing context-switching and latency for active forex and multi-asset traders.",
+      },
       aurabeauty: {
         challenge:
           "Beauty salons rely on phone or manual form bookings — a friction-heavy process that loses clients who want to book outside business hours. Staff spend significant time fielding routine scheduling calls, and there is no intelligent layer to handle availability conflicts, master preferences, or disambiguation when multiple specialists share a name.",
@@ -630,6 +648,13 @@ export const translations: Record<
           "A schema-driven UI generation engine that converts JSON component schemas into live React previews and production-ready TSX code, with an AI-powered playground for generating and editing components through natural language.",
         additionalInfo:
           "Turborepo monorepo · JSON schema → React renderer · TSX codegen with Form state · Multi-provider AI generation · 174 tests · Next.js, TypeScript, Mantine, Vitest",
+      },
+      forexbroker: {
+        title: "i88.io — Forex Broker & Market Analytics Platform",
+        description:
+          "All-in-one market analytics and trading intelligence platform providing real-time multi-asset data feeds, interactive charting, forex heatmaps, screeners, and customizable trader workspaces.",
+        additionalInfo:
+          "Real-time market analytics · Multi-asset workspace (Forex, Crypto, Stocks) · Interactive TradingView charts · Economic calendar & screeners · Next.js, TypeScript, WebSockets, TailwindCSS",
       },
       careconnect: {
         title: "CareConnect — Specialist Marketplace",
@@ -932,6 +957,14 @@ export const translations: Record<
         result:
           "Повна ліквідація залежності від розробників при створенні форм. Час виходу продукту на ринок (Time-to-Market) скоротився з кількох тижнів до кількох годин.",
       },
+      forexbroker: {
+        challenge:
+          "Трейдери та інвестори змушені використовувати безліч розрізнених інструментів і вкладок для моніторингу форекс-пар, криптоактивів та макроекономічних показників. Більшість фінансових порталів страждають від високої затримки даних, перевантажених негнучких інтерфейсів та повільної реакції на вихід важливих новин.",
+        solution:
+          "Створено єдину аналітичну платформу з потоковою передачею котирувань через WebSockets з низькою затримкою. Реалізовано модульні робочі простори з віджетами, що налаштовуються, інтерактивними графіками TradingView, тепловими картами кореляції валютних пар, фільтрами ринку (скрінерами) та інтегрованим економічним календарем.",
+        result:
+          "Оновлення котирувань у реальному часі із затримкою до 100 мс та плавною візуалізацією навіть під час високої волатильності. Об'єднання аналітики форекс, крипто та фондових ринків в одному робочому просторі усунуло необхідність перемикання між сервісами.",
+      },
       aurabeauty: {
         challenge:
           "Б'юті-салони залежали від телефонних дзвінків або ручних форм для запису — це гальмує клієнтів, які хочуть записатись поза робочим часом. Персонал витрачає значний час на рутинні дзвінки, а конфлікти розкладу та неоднозначність при збігу імен майстрів вирішуються вручну.",
@@ -1049,6 +1082,13 @@ export const translations: Record<
           "Schema-driven рушій генерації UI, який перетворює JSON-схеми компонентів у живі React-прев'ю та production-готовий TSX-код із AI-playground для генерації та редагування компонентів через природну мову.",
         additionalInfo:
           "Turborepo монорепо · JSON схема → React рендерер · TSX codegen зі станом форми · Мульти-провайдерна AI генерація · 174 тести · Next.js, TypeScript, Mantine, Vitest",
+      },
+      forexbroker: {
+        title: "i88.io — Форекс-брокер та платформа ринкової аналітики",
+        description:
+          "Універсальна платформа ринкової аналітики та трейдингової інформації з потоковими даними котирувань у реальному часі, інтерактивними графіками, тепловими картами форекс та робочими просторами, що налаштовуються.",
+        additionalInfo:
+          "Аналітика ринків у реальному часі · Мультиактивний простір (Forex, Crypto, Stocks) · Інтерактивні графіки TradingView · Економічний календар та скрінери · Next.js, TypeScript, WebSockets, TailwindCSS",
       },
       careconnect: {
         title: "CareConnect — Маркетплейс спеціалістів",
@@ -1350,6 +1390,14 @@ export const translations: Record<
         result:
           "Пълно премахване на зависимостта от разработчици при създаване на форми. Времето за пускане на продукт на пазара е намалено от няколко седмици на няколко часа.",
       },
+      forexbroker: {
+        challenge:
+          "Трейдъри и инвеститори бяха принудени да използват множество разпокъсани инструменти и раздели за проследяване на форекс двойки, криптовалути и макроикономически показатели. Съществуващите финансови портали страдаха от голямо забавяне на данните, претоварени негъвкави интерфейси и бавна реакция при събития с висока пазарна волатилност.",
+        solution:
+          "Проектирана е цялостна платформа за пазарен анализ с поточно предаване на котировки през WebSockets с минимално забавяне. Внедрени са модулни работни пространства с персонализирани уиджети, интерактивни графики TradingView, топлинни карти за корелация на валутни двойки, пазарни скрийнери и интегриран икономически календар с незабавно проследяване на събития.",
+        result:
+          "Обновяване на котировките в реално време за под 100 ms с гладко изобразяване при 60 кадъра в секунда по време на висока волатилност. Обединяването на анализа за форекс, крипто и фондовите пазари в едно синхронизирано пространство премахна нуждата от постоянно превключване между платформи.",
+      },
       aurabeauty: {
         challenge:
           "Beauty salons rely on phone or manual form bookings — a friction-heavy process that loses clients who want to book outside business hours. Staff spend significant time on routine scheduling, and there is no intelligent layer to handle availability conflicts or master disambiguation.",
@@ -1467,6 +1515,13 @@ export const translations: Record<
           "A schema-driven UI generation engine that converts JSON component schemas into live React previews and production-ready TSX code, with an AI-powered playground for generating components through natural language.",
         additionalInfo:
           "Turborepo monorepo · JSON schema → React renderer · TSX codegen with Form state · Multi-provider AI generation · 174 tests · Next.js, TypeScript, Mantine, Vitest",
+      },
+      forexbroker: {
+        title: "i88.io — Форекс брокер и платформа за пазарен анализ",
+        description:
+          "Цялостна платформа за пазарен анализ и търговска информация с данни в реално време, интерактивни графики, форекс топлинни карти и персонализирани работни пространства.",
+        additionalInfo:
+          "Пазарен анализ в реално време · Мултиактивно работно пространство (Forex, Crypto, Stocks) · TradingView графики · Икономически календар · Next.js, TypeScript, WebSockets, TailwindCSS",
       },
       careconnect: {
         title: "CareConnect — Specialist Marketplace",
@@ -1768,6 +1823,14 @@ export const translations: Record<
         result:
           "Całkowite wyeliminowanie zależności od programistów przy tworzeniu formularzy. Czas wprowadzenia produktu na rynek skrócony z kilku tygodni do kilku godzin.",
       },
+      forexbroker: {
+        challenge:
+          "Traderzy i inwestorzy musieli korzystać z wielu rozproszonych narzędzi i zakładek do monitorowania par walutowych forex, kryptowalut oraz wskaźników makroekonomicznych. Tradycyjne portale finansowe charakteryzują się wysokimi opóźnieniami danych, przeciążonymi, nieresponsywnymi interfejsami oraz powolną reakcją na publikacje kluczowych wiadomości rynkowych.",
+        solution:
+          "Zaprojektowano kompleksową platformę analityki rynkowej z niskimi opóźnieniami strumieniowania danych cenowych przez WebSockets. Wdrożono modułowe, w pełni konfigurowalne przestrzenie robocze z interaktywnymi wykresami TradingView, wielowalutowymi mapami cieplnymi korelacji forex, zaawansowanymi skanerami rynku oraz zintegrowanym kalendarzem ekonomicznym z natychmiastowym śledzeniem wpływu wydarzeń.",
+        result:
+          "Aktualizacje kwotowań w czasie rzeczywistym z opóźnieniem poniżej 100 ms i płynnym renderowaniem 60 klatek na sekundę nawet przy skrajnej zmienności. Połączenie analityki rynku forex, krypto i akcji w jednym zsynchronizowanym środowisku wyeliminowało konieczność ciągłego przełączania kontekstu.",
+      },
       aurabeauty: {
         challenge:
           "Beauty salons rely on phone or manual form bookings — a friction-heavy process that loses clients who want to book outside business hours. Staff spend significant time on routine scheduling, and there is no intelligent layer to handle availability conflicts or master disambiguation.",
@@ -1885,6 +1948,13 @@ export const translations: Record<
           "A schema-driven UI generation engine that converts JSON component schemas into live React previews and production-ready TSX code, with an AI-powered playground for generating components through natural language.",
         additionalInfo:
           "Turborepo monorepo · JSON schema → React renderer · TSX codegen with Form state · Multi-provider AI generation · 174 tests · Next.js, TypeScript, Mantine, Vitest",
+      },
+      forexbroker: {
+        title: "i88.io — Broker Forex i Platforma Analityki Rynkowej",
+        description:
+          "Kompleksowa platforma analityki rynkowej i wywiadu handlowego zapewniająca strumieniowanie danych w czasie rzeczywistym, interaktywne wykresy, mapy cieplne forex i konfigurowalne przestrzenie robocze.",
+        additionalInfo:
+          "Analityka rynkowa w czasie rzeczywistym · Przestrzeń multi-asset (Forex, Krypto, Akcje) · Wykresy TradingView · Kalendarz ekonomiczny i skanery · Next.js, TypeScript, WebSockets, TailwindCSS",
       },
       careconnect: {
         title: "CareConnect — Specialist Marketplace",
@@ -2187,6 +2257,14 @@ export const translations: Record<
         result:
           "Completa eliminazione della dipendenza dagli sviluppatori nella creazione di moduli. Time-to-Market ridotto da diverse settimane a poche ore.",
       },
+      forexbroker: {
+        challenge:
+          "I trader e gli investitori dovevano destreggiarsi tra molteplici strumenti frammentati e schede aperte per monitorare coppie forex, criptovalute e indicatori macroeconomici. I portali finanziari esistenti soffrivano di elevata latenza nei dati, interfacce sovraccariche e poco flessibili, nonché lentezza di risposta agli eventi di mercato ad alta volatilità.",
+        solution:
+          "Ingegnerizzata una piattaforma di market intelligence e analisi di livello istituzionale con streaming a bassa latenza dei prezzi via WebSocket. Implementati workspace modulari e personalizzabili con widget trascinabili, grafici interattivi TradingView, mappe termiche delle correlazioni forex, screener avanzati e un calendario economico integrato con monitoraggio istantaneo dell'impatto degli eventi.",
+        result:
+          "Aggiornamenti delle quotazioni in tempo reale inferiori a 100 ms con rendering fluido a 60 fps durante le fasi di elevata volatilità. La convergenza dell'analisi forex, crypto e azionaria in un unico ambiente sincronizzato ha ridotto drasticamente il cambio di contesto per i trader attivi.",
+      },
       aurabeauty: {
         challenge:
           "Beauty salons rely on phone or manual form bookings — a friction-heavy process that loses clients who want to book outside business hours. Staff spend significant time on routine scheduling, and there is no intelligent layer to handle availability conflicts or master disambiguation.",
@@ -2304,6 +2382,13 @@ export const translations: Record<
           "A schema-driven UI generation engine that converts JSON component schemas into live React previews and production-ready TSX code, with an AI-powered playground for generating components through natural language.",
         additionalInfo:
           "Turborepo monorepo · JSON schema → React renderer · TSX codegen with Form state · Multi-provider AI generation · 174 tests · Next.js, TypeScript, Mantine, Vitest",
+      },
+      forexbroker: {
+        title: "i88.io — Broker Forex e Piattaforma di Analisi di Mercato",
+        description:
+          "Piattaforma all-in-one per l'analisi di mercato e l'intelligence di trading che fornisce feed di dati in tempo reale, grafici interattivi, mappe termiche forex e workspace personalizzabili.",
+        additionalInfo:
+          "Analisi di mercato in tempo reale · Workspace multi-asset (Forex, Cripto, Azioni) · Grafici TradingView · Calendario economico · Next.js, TypeScript, WebSockets, TailwindCSS",
       },
       careconnect: {
         title: "CareConnect — Specialist Marketplace",
@@ -2606,6 +2691,14 @@ export const translations: Record<
         result:
           "Élimination complète de la dépendance aux développeurs lors de la création de formulaires. Time-to-Market réduit de plusieurs semaines à quelques heures.",
       },
+      forexbroker: {
+        challenge:
+          "Les traders et investisseurs devaient jongler entre de multiples outils fragmentés pour surveiller les paires de devises forex, les cryptomonnaies et les indicateurs macroéconomiques. Les portails financiers existants souffraient d'une latence élevée, d'interfaces encombrées et peu configurables, ainsi que d'une réactivité insuffisante lors des pics de volatilité.",
+        solution:
+          "Conception d'une plateforme d'intelligence de marché institutionnelle avec flux de prix en temps réel à faible latence via WebSockets. Mise en place d'espaces de travail modulaires et personnalisables avec widgets déplaçables, graphiques interactifs TradingView, cartes thermiques de corrélation forex, filtres de marché avancés et calendrier économique synchronisé avec impact instantané.",
+        result:
+          "Mises à jour des cours en temps réel sous les 100 ms avec un rendu fluide à 60 fps même en période de forte volatilité. La centralisation des analyses forex, crypto et actions au sein d'un espace unifié a permis d'éliminer la dispersion entre applications pour les traders.",
+      },
       aurabeauty: {
         challenge:
           "Les salons de beauté dépendent des appels téléphoniques ou des formulaires manuels pour les réservations — un processus contraignant qui fait perdre des clients souhaitant prendre rendez-vous en dehors des heures d'ouverture. Le personnel consacre beaucoup de temps aux appels de planification routiniers.",
@@ -2723,6 +2816,13 @@ export const translations: Record<
           "A schema-driven UI generation engine that converts JSON component schemas into live React previews and production-ready TSX code, with an AI-powered playground for generating components through natural language.",
         additionalInfo:
           "Turborepo monorepo · JSON schema → React renderer · TSX codegen with Form state · Multi-provider AI generation · 174 tests · Next.js, TypeScript, Mantine, Vitest",
+      },
+      forexbroker: {
+        title: "i88.io — Courtier Forex et Plateforme d'Analyse de Marché",
+        description:
+          "Plateforme tout-en-un d'analyse de marché et d'intelligence de trading offrant des flux de données en temps réel, des graphiques interactifs, des cartes thermiques forex et des espaces de travail personnalisables.",
+        additionalInfo:
+          "Analyse de marché en temps réel · Espace multi-actifs (Forex, Crypto, Actions) · Graphiques TradingView · Calendrier économique · Next.js, TypeScript, WebSockets, TailwindCSS",
       },
       careconnect: {
         title: "CareConnect — Specialist Marketplace",
